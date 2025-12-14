@@ -1,0 +1,53 @@
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 16px;
+  max-width: 420px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 14px;
+  color: #111;
+}
+
+.todo-item.completed .todo-text {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.todo-check,
+.todo-delete {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  color: #555;
+  padding: 4px;
+}
+
+.todo-check:hover {
+  color: #16a34a;
+}
+
+.todo-delete:hover {
+  color: #dc2626;
+}
+
+.todo-empty {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #777;
+}
